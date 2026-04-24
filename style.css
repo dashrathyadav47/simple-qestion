@@ -1,0 +1,21 @@
+.container{
+    margin-left:200px;
+    background-color: rgb(194, 55, 55);
+     /* padding-left: 300px; */
+    /* padding: 250px; */ 
+    height: 800px;
+    width: 500px;
+    padding: 20px;
+
+} 
+#button{
+    
+    margin-top: 40px;
+    /* margin-left: 200px; */
+    padding-left: 100px;
+    padding-right: 100px;
+    margin-left: 25px;
+    background-color: blue;
+    color: aliceblue;
+    border-radius: 20px;
+}
