@@ -1,21 +1,25 @@
 .container{
     margin-left:200px;
-    background-color: rgb(194, 55, 55);
+    background-color: rgb(142, 202, 107);
      /* padding-left: 300px; */
     /* padding: 250px; */ 
     height: 800px;
-    width: 500px;
-    padding: 20px;
+    width: 500px;padding: 20px;
 
 } 
-#button{
+.button-btn{
     
     margin-top: 40px;
-    /* margin-left: 200px; */
-    padding-left: 100px;
-    padding-right: 100px;
-    margin-left: 25px;
-    background-color: blue;
-    color: aliceblue;
-    border-radius: 20px;
+    margin-left: 140px;
+
+    background-color: rgb(12, 3, 3);
+    color: rgb(235, 230, 230);
+    height: 30px;
+    width: 200px;
+    padding: 0%;
+    
+    
+}
+#out{
+    text-align: center;
 }

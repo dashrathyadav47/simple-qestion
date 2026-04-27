@@ -4,14 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Cricket MCQ</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <div class="container">
         <h1 style="text-align: center;">Cricket Quiz</h1>
-        <form id="quizform"></form>
+        <form id="quizform">
         <div class="question">
             <p>1.Who has the most centuries in international Cricket ?</p>
             <label>
@@ -77,7 +77,7 @@
            
          <p> 5.Which baller was  has taken the most wickets in Test match ?</p>
           <label>
-            <input type="radio" name="q5" value="Mutiah muralthram" >Mutiah muralthram
+            <input type="radio" name="q5" value="Muttiah Muralitharan" >Muttiah Muralitharan
             </label><br>
             <label>
             <input type="radio" name="q5" value="Shane waris" >Shane waris
@@ -90,7 +90,13 @@
             </label><br>
         </div>
     </div>
-        <button id="button">Submit</button>
+        <button type="submit" class="button-btn">Submit</button>
+        </form>
+        <div class="result" id="result">
+            <div id="out">
+
+            </div>
+        </div>
     </div>
     <script src="script.js"></script>
 </body>
